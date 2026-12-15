@@ -8,7 +8,7 @@ I file in `media/` sono pubblicati con GitHub Pages: Metricool li scarica da qui
 | Cartella | Contenuto |
 |---|---|
 | `index.html` | Il piano da sfogliare: calendario, rubriche, anteprime di grafiche e reel. |
-| `media/<NN>_<data>_<formato>_<tema>/` | Le grafiche (JPG 1080×1350 o 1080×1080) e i reel (MP4 1080×1920 + copertina) di ogni contenuto. |
+| `media/<NN>_<data>_<formato>_<tema>/` | Le grafiche (JPG 1080×1350; i post singoli fino al 12/12/2026 sono 1080×1080, quelli dal 24/12 in poi 1080×1350) e i reel (MP4 1080×1920 + copertina) di ogni contenuto. |
 | `data/registro.json` | Il registro di tutti i contenuti pubblicati o programmati: ID, data, rubrica, serie, tema, titolo, caption, foto usate. |
 | `data/ciclo2_temi.json` | I 78 temi già riservati per il ciclo 2 (1 giugno – 27 novembre 2027) e il materiale da chiedere a HOPI. |
 | `metricool/` | Il CSV pronto da importare in Metricool. |
