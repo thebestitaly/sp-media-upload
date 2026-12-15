@@ -1,6 +1,6 @@
 {
  "brand": "Space Pillow",
- "aggiornato": "2026-11-21",
+ "aggiornato": "2026-12-15",
  "rubriche": [
   {
    "n": "Il cuscino",
@@ -108,8 +108,8 @@
   "Dal tramonto ai sogni, in quattro tappe. Space Pillow arriva alla fine, quando la missione più importante comincia.",
   "Insieme al cuscino trovi cinque regali per trasformare la buonanotte in un'avventura. Tutti compresi nel prezzo.",
   "Space Pillow è realizzato in Flofom Soft Air, un materiale elastico e traspirante con sagomature a onda.",
-  "Lo abbiamo fatto provare alle famiglie prima di lanciarlo. Ecco cosa ci hanno detto, a casa loro.",
   "Ogni sera, quando la luce si abbassa, comincia la missione più importante: riposare per crescere.",
+  "Lo abbiamo fatto provare alle famiglie prima di lanciarlo. Ecco cosa ci hanno detto, a casa loro.",
   "Contenuto informativo: per dubbi sul sonno o sulla postura del tuo bambino parla con il pediatra.",
   "Per gli anni delle elementari, quando si cresce in fretta: un po' più grande, sempre su misura.",
   "Sicuro, antibatterico e anallergico: pensato per la pelle e il respiro dei bambini.",
@@ -120,13 +120,13 @@
   "La forma a onda sostiene il collo e lascia la testa libera di appoggiarsi.",
   "Abbiamo una regola semplice: fare solo promesse che possiamo mantenere.",
   "Soddisfatti o rimborsati: 30 giorni per il reso, con rimborso completo",
-  "L'aria circola e la testa resta fresca, anche nelle notti d'estate.",
-  "Torcia accesa, libro aperto: l'avventura continua sotto le coperte.",
   "Testa e collo in linea, respiro leggero. Il resto lo fanno i sogni.",
+  "Torcia accesa, libro aperto: l'avventura continua sotto le coperte.",
+  "L'aria circola e la testa resta fresca, anche nelle notti d'estate.",
   "Una mano sulla fronte, e la testa trova il suo posto sul cuscino.",
   "Per portare il cuscino in viaggio, dai nonni o in vacanza.",
-  "Cuscino ergonomico su misura, con il kit dell'astronauta.",
   "Per i più grandi di casa: la taglia più alta della gamma.",
+  "Cuscino ergonomico su misura, con il kit dell'astronauta.",
   "Poster, diario, metro, zainetto e mini torcia inclusi",
   "Per scrivere (o disegnare) cosa ha sognato stanotte.",
   "Per vedere quanto cresce, e quando cambiare taglia.",
@@ -706,7 +706,7 @@
    ],
    "folder": "11_2026-12-24_POST_buon-natale-piccoli-astronauti",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -784,7 +784,7 @@
    ],
    "folder": "13_2026-12-29_POST_quanto-e-cresciuto-quest-anno",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -860,7 +860,7 @@
    "photos": [],
    "folder": "15_2027-01-02_POST_primo-sogno-anno",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -938,7 +938,7 @@
    ],
    "folder": "17_2027-01-07_POST_taglia-small",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1052,7 +1052,7 @@
    "photos": [],
    "folder": "20_2027-01-14_POST_regalo-poster",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1088,7 +1088,7 @@
    "photos": [],
    "folder": "21_2027-01-16_POST_dove-andresti",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1288,7 +1288,7 @@
    ],
    "folder": "26_2027-01-28_POST_recensione-sfoderabile",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1444,7 +1444,7 @@
    "photos": [],
    "folder": "30_2027-02-06_POST_regalo-diario",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1481,7 +1481,7 @@
    ],
    "folder": "31_2027-02-09_POST_recensione-morbido",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1598,7 +1598,7 @@
    ],
    "folder": "34_2027-02-16_POST_taglia-medium",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1709,7 +1709,7 @@
    "photos": [],
    "folder": "37_2027-02-23_POST_trentanni-ricerca",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1786,7 +1786,7 @@
    "photos": [],
    "folder": "39_2027-02-27_POST_disegna-pianeta",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1862,7 +1862,7 @@
    ],
    "folder": "41_2027-03-04_POST_recensione-tessuto",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -1898,7 +1898,7 @@
    "photos": [],
    "folder": "42_2027-03-06_POST_festa-papa-domanda",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2058,7 +2058,7 @@
    ],
    "folder": "46_2027-03-16_POST_taglia-large",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2213,7 +2213,7 @@
    "photos": [],
    "folder": "50_2027-03-25_POST_due-anni-lavoro",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2291,7 +2291,7 @@
    ],
    "folder": "52_2027-03-30_POST_pasqua-regalo",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2327,7 +2327,7 @@
    "photos": [],
    "folder": "53_2027-04-01_POST_indovinello-stella",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2482,7 +2482,7 @@
    "photos": [],
    "folder": "57_2027-04-10_POST_tramonto-piu-tardi",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2595,7 +2595,7 @@
    ],
    "folder": "60_2027-04-17_POST_taglia-xl",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2747,7 +2747,7 @@
    "photos": [],
    "folder": "64_2027-04-27_POST_reso-30-giorni",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2824,7 +2824,7 @@
    "photos": [],
    "folder": "66_2027-05-01_POST_sogno-nuvola",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -2984,7 +2984,7 @@
    ],
    "folder": "70_2027-05-11_POST_stabile-navicella",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -3142,7 +3142,7 @@
    ],
    "folder": "74_2027-05-20_POST_ugc-foto-metro",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
@@ -3215,7 +3215,7 @@
    "photos": [],
    "folder": "76_2027-05-25_POST_kit-completo-recap",
    "files": [
-    "post_1080x1080.jpg"
+    "post_1080x1350.jpg"
    ],
    "cover": null
   },
